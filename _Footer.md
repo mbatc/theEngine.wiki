@@ -1,1 +1,1 @@
-| [Updates 11-20](www.github.com) | [Next Page ->](www.github.com) |
+| [Home](www.github.com) | [Project Code](https://github.com/mbatc/theEngine) | [Wiki Home Page](https://github.com/mbatc/theEngine/wiki/) | [Update List](www.github.com) |
